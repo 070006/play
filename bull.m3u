@@ -1,12 +1,12 @@
 #EXTM3U deinterlace=1 m3uautoload=1 url-tvg="https://iptvx.one/EPG"
-#EXTINF:-1  group-title="Информация 📌" tvg-logo="https://dl.dropbox.com/scl/fi/ov1ojkcly2djf8nzi225x/bull1.png?rlkey=do43cim9aaa23lenkd86pgz9s&st=p8tiyvxj", Обновлено: ❄️ 12.12.2026 🎄
+#EXTINF:-1  group-title="Информация 📌" tvg-logo="https://dl.dropbox.com/scl/fi/ov1ojkcly2djf8nzi225x/bull1.png?rlkey=do43cim9aaa23lenkd86pgz9s&st=p8tiyvxj", Обновлено: ❄️ 13.12.2026 🎄
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="Первый HD" url-tvg="iptvx.one" tvg-id="pervy" tvg-logo="https://dl.dropbox.com/s/2qri8tu8q1wiu0h/Pervyihd.png", Первый HD
 https://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="Первый HD" url-tvg="iptvx.one" tvg-id="pervy" tvg-logo="https://dl.dropbox.com/s/i1n4pja1cfx843e/pervyj.png" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый канал (Тула)
 https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="Россия 1 HD" url-tvg="iptvx.one" tvg-id="rossia1" tvg-logo="https://dl.dropbox.com/scl/fi/sqp4yrkddpt8qr7nzfr1l/Russia1.png?rlkey=osr3jjbxtshr9uaotqxa9dlge&st=xkrwu85o", Россия 1 HD
-https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
+https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="Россия 1 HD" url-tvg="iptvx.one" tvg-id="rossia1" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/115/logo_256_1655391177.png" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия 1 (Тула)
 https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R04_OTT_CT_TULA_ROSSIA1/variant.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="НТВ HD" url-tvg="iptvx.one" tvg-id="ntv" tvg-logo="https://dl.dropbox.com/scl/fi/yc6fdj29r91wz0p9kc87g/ntv.png?rlkey=m7etmtv0nyaf34aoc0mbyhhl1&st=e5safrtx", НТВ HD
@@ -157,8 +157,6 @@ http://127.0.0.1:6878/hls/manifest.m3u8?infohash=6eccf3104e984a7f2705ac6215c74e7
 http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" url-tvg="iptvx.one" tvg-id="zvezda-plus" tvg-logo="https://dl.dropbox.com/s/to5g2uymykciisn/zvezda-plus.png", Звезда Плюс HD
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1  group-title="Pro 🇷🇺" url-tvg="iptvx.one" tvg-id="360-podmoskovie" tvg-logo="https://dl.dropbox.com/s/0y1m8f1fx9u0sg2/360-podmoskovie.png", 360° HD
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="TV1000 HD" url-tvg="iptvx.one" tvg-id="tv1000" tvg-logo="https://filmax-tv.ru/storage/images/channels/2507417acbe490236cbd6fb04755cd90.png?d=1733846416", Viju TV1000 HD
 http://127.0.0.1:6878/ace/getstream?infohash=b2937e666b87952e13f299d9ee52bd77117f5ccb&.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="TV1000 Action HD" url-tvg="iptvx.one" tvg-id="tv1000-action" tvg-logo="https://filmax-tv.ru/storage/images/channels/4d30d7a1bd1c52d5744dc6afe29fc150.png?d=1733846416", Viju TV1000 Action HD
@@ -2044,10 +2042,10 @@ https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
 
 
 
-
-
-
-
+#EXTINF:-1  group-title="С сайтов" tvg-name="Россия 1 HD" url-tvg="iptvx.one" tvg-id="rossia1" tvg-logo="https://dl.dropbox.com/s/zymt7jjcsemmfd6/russia1.png", Россия 1 HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1  group-title="С сайтов" tvg-name="Россия 1" url-tvg="iptvx.one" tvg-id="rossia1" tvg-logo="https://dl.dropbox.com/s/zymt7jjcsemmfd6/russia1.png", Россия 1 (Тула)
+https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="НТВ HD" url-tvg="iptvx.one" tvg-id="ntv" tvg-logo="https://dl.dropbox.com/s/ao3o2kko3zlul99/ntvhd_belyy.png", НТВ HD
 https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="НТВ HD" url-tvg="iptvx.one" tvg-id="ntv" tvg-logo="https://dl.dropbox.com/s/ao3o2kko3zlul99/ntvhd_belyy.png", НТВ HD
@@ -2060,8 +2058,10 @@ https://cdn.ntv.ru/ntv7/tracks-v1a1/playlist.m3u8
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="Россия К" url-tvg="iptvx.one" tvg-id="kultura" tvg-logo="https://dl.dropbox.com/scl/fi/svucxh0v7kumt12d456tm/rossiya_kultura.png?rlkey=wvkso8jj612z9q3fvy4z1h6tn&st=5vxwv1cp", Россия К
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
-
-
+#EXTINF:-1  group-title="С сайтов" tvg-name="Россия 24" url-tvg="iptvx.one" tvg-id="rossia-24" tvg-logo="https://dl.dropbox.com/s/df8e521qutg48ce/russia-24.png", Россия 24 HD
+https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1  group-title="С сайтов" tvg-name="Россия 24" url-tvg="iptvx.one" tvg-id="rossia-24" tvg-logo="https://dl.dropbox.com/s/df8e521qutg48ce/russia-24.png", Россия 24 (Тула)
+https://live-gtrk.smotrim.ru/vgtrk/tula/russia24-sd/index.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="Мир HD" url-tvg="iptvx.one" tvg-id="mir" tvg-logo="https://dl.dropbox.com/s/jmxs11017gqj0y0/mirtv.png", Мир HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="МИР 24" url-tvg="iptvx.one" tvg-id="mir-24" tvg-logo="https://filmax-tv.ru/storage/images/channels/f5411a8935905ce18c4ee9da8c349dbc.png?d=1713260715", МИР 24 HD
@@ -2076,14 +2076,16 @@ https://live-4.otcnet.ru/504/135/1080p/index.m3u8
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов", Неизвестная планета HD 
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1  group-title="С сайтов" url-tvg="iptvx.one" tvg-id="360-podmoskovie" tvg-logo="https://dl.dropbox.com/s/0y1m8f1fx9u0sg2/360-podmoskovie.png", 360° HD
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов" url-tvg="iptvx.one" tvg-id="360-news", 360° Новости HD
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+
+
 #EXTINF:-1  group-title="С сайтов", RT News
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-id="rtd-ru" tvg-logo="https://dl.dropbox.com/s/sxf9ufcsg8j4zuw/rtd.png", RTД HD
 http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
-
-
 #EXTINF:-1  group-title="С сайтов", РБК-ТВ HD
 http://online.video.rbc.ru/online/rbctv_1080p/index.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="NO EPG News (заглушка)" url-tvg="iptvx.one" tvg-id="no_epg_news" tvg-logo="https://dl.dropbox.com/scl/fi/rzhrgj6f5brl6i4955dd9/tass.png?rlkey=n4sj1q0sozxb77a3jb57nkxna&st=r5d573w1", ТАСС
@@ -2141,12 +2143,14 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов", Москва 24
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 #EXTINF:-1  group-title="С сайтов", Лен ТВ 24
-https://stream.smotrim.ru/hls/lentv24/playlist_5.m3u8
+https://stream.smotrim.ru/hls/lentv24/playlist.m3u8?entity=channel&id=275&sign=2b38bf6446fb73e2168144c12a7a3d13
 #EXTINF:-1  group-title="С сайтов", Крым 24
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 
 
-#EXTINF:-1  group-title="С сайтов", Краснодар
+#EXTINF:-1  group-title="С сайтов" tvg-id="nn-24", Нижний Новгород 24
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1  group-title="С сайтов" tvg-id="krasnodar", Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов", Ника ТВ
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
@@ -2258,3 +2262,5 @@ https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-name="Честный детектив", Смотрим Честный детектив 
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1  group-title="С сайтов", Смотрим 100% к 1
+https://stream.smotrim.ru/hls3/fasttv08/playlist.m3u8?entity=channel&id=988&sign=0c3243bc91d0b7cd23688d61c7a98d08
