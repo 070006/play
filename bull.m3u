@@ -1408,6 +1408,8 @@ http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
 http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ННТВ (Нижний Новгород)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ННТВ (Нижний Новгород)
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_NN24/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="ННТВ (Нижний Новгород)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ННТВ (Нижний Новгород)
+http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния ТВ (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния ТВ (Хабаровск)
 http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_GUBERNYA/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ОТВ Челябинск" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТВ Челябинск
