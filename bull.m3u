@@ -1396,12 +1396,28 @@ http://127.0.0.1:6878/hls/manifest.m3u8?infohash=050702a6580361bbf040fbb42f8004a
 http://127.0.0.1:6878/hls/manifest.m3u8?infohash=ad79254b1abbd8cc5d0fc5c8418356eddd3cb717&.m3u8
 #EXTINF:-1  group-title="↕️ Познавательные 🔍" tvg-id="love-nature-4k", Love Nature 4K
 http://127.0.0.1:6878/hls/manifest.m3u8?id=a54d3ec9d49487cb1e9102c74f341fec4cebd189&.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="ТНВ-Татарстан (Казань)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНВ-Татарстан (Казань)
+http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="БСТ (Уфа)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", БСТ (Уфа)
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_BST/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="12 канал Омск HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 12 канал Омск HD
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_12CHANNEL/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="ТВ-ИН (Магнитогорск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТВ-ИН (Магнитогорск)
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="78" tvg-id="78kanal" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 78 HD
+http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="Первый Ярославский HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый Ярославский HD
+http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-id="nn-24", Нижний Новгород 24
+https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния ТВ (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния ТВ (Хабаровск)
+http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_GUBERNYA/variant.m3u8
+#EXTINF:-1  group-title="Региoнальные" tvg-name="ОТВ Челябинск" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТВ Челябинск
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="1 КБР (Нальчик)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 1 КБР (Нальчик)
 http://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_NALCH_KBR/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="10 канал Новокузнецк" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 10 канал Новокузнецк
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_DESYATKA/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="12 канал Омск HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 12 канал Омск HD
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_12CHANNEL/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="12 канал Череповец" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 12 канал Череповец
 http://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="2x2 (+2)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 2x2 (+2)
@@ -1424,12 +1440,8 @@ http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_6TV/variant.m3u8
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="8 канал (Красноярск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 8 канал (Красноярск)
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="8 канал Владивосток" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 8 канал Владивосток
-http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="8 канал Новосибирск" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 8 канал Новосибирск
 http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="78" tvg-id="78kanal" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", 78 HD
-http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="NEXT-TV" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", NEXT-TV
 http://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="TMTV" tvg-id="tmtv" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", TMTV
@@ -1474,14 +1486,10 @@ http://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
 http://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Брянская губерния" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Брянская губерния
 http://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="БСТ (Уфа)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", БСТ (Уфа)
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_BST/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="БСТ 24 БРАТСК" tvg-id="БСТ 24" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", БСТ-24 (Братск)
 http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="БУРЯАД ТВ" tvg-id="Буряад ТВ" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Буряад ТВ HD (Республика Бурятия)
 http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_BURYAAD/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Вектор 24 (Губкинский)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Вектор 24 (Губкинский)
-http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_VEKTOR24_GUBK/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ВЕРХНЕКАМЬЕ ТВ" tvg-id="ЛИГА-Березники" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Верхнекамье-ТВ (Березники)
 http://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_VERHTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Ветта-24 (Пермь)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Ветта-24 (Пермь)
@@ -1506,8 +1514,6 @@ http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
 http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния (Самара)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния (Самара)
 http://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния ТВ (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния ТВ (Хабаровск)
-http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_GUBERNYA/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния-33 (Владимир)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния-33 (Владимир)
 http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_VLAD_GUBERNIA33/variant.m3u8
 
@@ -1538,8 +1544,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
 http://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_IVAN_IOT/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Известия Воронеж" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Известия Воронеж
 http://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_IZVESTIYA/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Импульс (Ямало-Ненецкий АО)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Импульс (Ямало-Ненецкий АО)
-http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_IMPULS_NBK/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Инком ТВ (Талица)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Инком ТВ (Талица)
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_INKOMTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Инфо 24 HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Инфо 24 HD
@@ -1588,8 +1592,6 @@ http://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_OTT_STH_KRDAR_MAYKOP/varian
 http://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_MAMONT/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Матур ТВ (Башкортостан)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Матур ТВ (Башкортостан)
 http://s45177.cdn.ngenix.net/hls/CH_R02_MATURTV/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="МИГ ТВ НОЯБРЬСК" tvg-id="МИГ ТВ" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Миг ТВ Ноябрьск HD
-http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIG_TV_URAL_YNF/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Мир (+2)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Мир (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Мир (+4)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Мир (+4)
@@ -1606,8 +1608,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Муз ТВ (+7)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Муз ТВ (+7)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Муравленко 24" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Муравленко 24
-http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MURAVLENKO_24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Мы и город" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Мы и город
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="МЭТР" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", МЭТР
@@ -1660,8 +1660,6 @@ http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u
 http://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_OTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ОТВ Сахалин" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТВ Сахалин
 http://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="ОТВ Челябинск" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТВ Челябинск
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ОТР (Екатеринбург)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТР (Екатеринбург)
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_OTR_EKT/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ОТР (Оренбург)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТР (Оренбург)
@@ -1674,8 +1672,6 @@ http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_OTS/variant.m3u8
 http://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Первый городской (Киров)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый городской (Киров)
 http://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R03_PERVYGORODSKOY/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Первый городской (Омск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый городской (Омск)
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_1GORODSKOY/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Первый канал (+1)" tvg-id="pervy-pl1" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый канал (+1)
 http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Первый канал (+2)" tvg-id="pervy-pl2" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый канал (+2)
@@ -1696,14 +1692,10 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
 http://s14131.cdn.ngenix.net/hls/CH_R03_1TV_KAM/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Первый канал (-1)" tvg-id="pervy-mn1" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый канал (-1)
 http://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Первый канал (Магадан)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый канал (Магадан)
-http://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_1TV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Первый областной Орел" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый областной Орел
 http://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Первый Тульский HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый Тульский HD
 http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Первый Ярославский HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый Ярославский HD
-http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Прима (Красноярск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Прима (Красноярск)
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Про жизнь HD" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Про жизнь HD
@@ -1766,8 +1758,6 @@ http://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_ROSSIA1/variant.m3u8
 http://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_ROSSIA1/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Россия 1 (-1)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия 1 (-1)
 http://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_KLGR_ROSSIA1/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Россия 1 (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия 1 (Хабаровск)
-http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_ROSSIA1/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Россия К (+2)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия К (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Россия К (+4)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия К (+4)
@@ -1776,12 +1766,8 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Россия-24 (Екатеринбург)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия-24 (Екатеринбург)
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_EKT/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Россия-24 (Магадан)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия-24 (Магадан)
-http://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_ROSSIA24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Россия-24 (Омск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия-24 (Омск)
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_OMSKOBL/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Россия-24 (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Россия-24 (Хабаровск)
-http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_ROSSIA24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="РТК ЗАБАЙКАЛЬЕ" tvg-id="РТК Забайкалье" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", РТК Забайкалье (Читинская область)
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_CHITA_RTKZAB/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="РТС - Абакан" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", РТС - Абакан
@@ -1876,8 +1862,6 @@ http://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_MURM_TVC/variant.m3u8
 http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Тверской Проспект - Регион" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Тверской Проспект - Регион
 http://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="ТВ-ИН (Магнитогорск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТВ-ИН (Магнитогорск)
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ТВК HD" tvg-id="tvk-krasnoyarsk" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТВК Красноярск HD
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Сургут 86" tvg-id="86-surgut" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Телеканал 86 Сургут HD
@@ -1892,8 +1876,6 @@ http://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_RYAZ_TKP/variant.m3u8
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_TNV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ТНВ-Планета (Казань)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНВ-Планета (Казань)
 http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TNV_PLANETA_URAL/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="ТНВ-Татарстан (Казань)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНВ-Татарстан (Казань)
-http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ТНР24" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНР24 (Нижневартовск)
 http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="ТНТ (+2)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНТ (+2)
@@ -1930,8 +1912,6 @@ http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
 http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Удмуртия (Ижевск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Удмуртия (Ижевск)
 http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Ульяновская правда" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Ульяновская правда
-http://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R01_ULPRAVDA/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Чаваш ЕН" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Чаваш ЕН
 http://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
 #EXTINF:-1  group-title="Плюсовые" tvg-name="Че (+2)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Че (+2)
@@ -1962,8 +1942,6 @@ http://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
 http://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Якутия 24" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Якутия 24
 http://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_YKT/variant.m3u8
-#EXTINF:-1  group-title="Региoнальные" tvg-name="Ямал 1" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Ямал 1
-http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ARKTIKA24_URAL_YNF/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Ямал Регион" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Ямал Регион
 http://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
 #EXTINF:-1  group-title="Беларусь 🇧🇾" tvg-id="belarus1" tvg-logo="https://filmax-tv.ru/storage/images/channels/75d0f00fcdb0cd2c5630c99aa901a513.png?d=1719315015", Беларусь 1 HD
@@ -2148,8 +2126,6 @@ https://stream.smotrim.ru/hls/lentv24/playlist.m3u8?entity=channel&id=275&sign=2
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 
 
-#EXTINF:-1  group-title="С сайтов" tvg-id="nn-24", Нижний Новгород 24
-https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-id="krasnodar", Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
 #EXTINF:-1  group-title="С сайтов", Ника ТВ
@@ -2264,4 +2240,3 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1  group-title="С сайтов", Смотрим 100% к 1
 https://stream.smotrim.ru/hls3/fasttv08/playlist.m3u8?entity=channel&id=988&sign=0c3243bc91d0b7cd23688d61c7a98d08
-
