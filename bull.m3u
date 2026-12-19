@@ -1,5 +1,5 @@
 #EXTM3U deinterlace=1 m3uautoload=1 url-tvg="https://iptvx.one/EPG"
-#EXTINF:-1  group-title="Информация 📌" tvg-logo="https://dl.dropbox.com/scl/fi/ov1ojkcly2djf8nzi225x/bull1.png?rlkey=do43cim9aaa23lenkd86pgz9s&st=p8tiyvxj", Обновлено: ❄️ 18.12.2026 🎄
+#EXTINF:-1  group-title="Информация 📌" tvg-logo="https://dl.dropbox.com/scl/fi/ov1ojkcly2djf8nzi225x/bull1.png?rlkey=do43cim9aaa23lenkd86pgz9s&st=p8tiyvxj", Обновлено: ❄️ 19.12.2026 🎄
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
 #EXTINF:-1  group-title="Pro 🇷🇺" tvg-name="Первый HD" url-tvg="iptvx.one" tvg-id="pervy" tvg-logo="https://dl.dropbox.com/s/2qri8tu8q1wiu0h/Pervyihd.png", Первый HD
 https://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
@@ -1409,7 +1409,7 @@ http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ННТВ (Нижний Новгород)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ННТВ (Нижний Новгород)
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_NN24/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ННТВ (Нижний Новгород)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ННТВ (Нижний Новгород)
-http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="Губерния ТВ (Хабаровск)" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Губерния ТВ (Хабаровск)
 http://s97982.cdn.ngenix.net/hls/CH_R27_OTT_DV_HVSK_GUBERNYA/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-name="ОТВ Челябинск" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ОТВ Челябинск
@@ -2122,12 +2122,18 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 #EXTINF:-1  group-title="С сайтов", Лен ТВ 24
 https://stream.smotrim.ru/hls/lentv24/playlist.m3u8?entity=channel&id=275&sign=2b38bf6446fb73e2168144c12a7a3d13
-#EXTINF:-1  group-title="С сайтов", Крым 24
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-
-
+#EXTINF:-1  group-title="Wink" tvg-id="krym24" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Крым 24 HD
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KRYM24HD/variant.m3u8
+#EXTINF:-1  group-title="Wink" tvg-id="pervy-krymsky" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый Крымский
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KRYM1/variant.m3u8
+#EXTINF:-1  group-title="Wink" tvg-id="pervy-sevastopolsky" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Первый Севастопольский
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERVIJSEVASTOPOL/variant.m3u8
+#EXTINF:-1  group-title="Wink" tvg-id="nts-sevastopol" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", НТС
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTSHD/variant.m3u8
 #EXTINF:-1  group-title="С сайтов" tvg-id="krasnodar", Краснодар
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1  group-title="Wink" tvg-id="infokanal-sevastopol" catchup-days="3" catchup="append" catchup-source="?offset=-${offset}&utcstart=${timestamp}", СТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STVHD/variant.m3u8
 #EXTINF:-1  group-title="Региoнальные" tvg-id="nn-24", Нижний Новгород 24
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
 #EXTINF:-1  group-title="С сайтов", Ника ТВ
@@ -2242,3 +2248,4 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1  group-title="С сайтов", Смотрим 100% к 1
 https://stream.smotrim.ru/hls3/fasttv08/playlist.m3u8?entity=channel&id=988&sign=0c3243bc91d0b7cd23688d61c7a98d08
+
